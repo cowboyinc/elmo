@@ -24,7 +24,7 @@ concurrency:
 jobs:
   cla:
     name: Verify CLA signature
-    runs-on: ubuntu-latest
+    runs-on: cowboy-16c-bm
     timeout-minutes: 2
     steps:
       - name: Checkout
